@@ -1,0 +1,633 @@
+body {
+    font-family: Arial, sans-serif;
+}
+/* nav bar */
+.top-navbar {
+    background-color: #2f52d3;
+}
+
+.navbar-brand {
+    color: #fff !important;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.nav-link {
+    color: #fff !important;
+    font-weight: 500;
+}
+
+
+
+.search-input {
+    width: 400px;
+    border-radius: 30px;
+    padding-left: 40px;
+}
+
+.search-wrapper {
+    position: relative;
+}
+
+.search-wrapper i {
+    position: absolute;
+    top: 50%;
+    left: 15px;
+    transform: translateY(-50%);
+    color: gray;
+}
+
+.cart-badge {
+    position: absolute;
+    top: -5px;
+    right: -8px;
+    font-size: 12px;
+}
+.navbar ul li a.active {
+    color: #ffcc00 !important; 
+    font-weight: bold;
+    text-decoration: underline; 
+}
+
+
+
+@media (max-width: 992px) {
+    .search-input {
+        width: 100%;
+        margin: 10px 0;
+    }
+}
+/* drop down */
+/* Mega Menu */
+/* MEGA MENU FIX */
+.navbar .dropdown-menu {
+  margin-top: 0;
+}
+
+.navbar .nav-item.dropdown {
+  position: static;
+}
+
+.navbar .dropdown-menu {
+  width: 100%;
+  left: 0;
+  right: 0;
+  display: none;
+}
+
+.navbar .nav-item.dropdown:hover > .dropdown-menu {
+  display: block;
+  visibility: visible;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Remove Bootstrap click transform issue */
+.dropdown-menu.fade {
+  transform: none !important;
+}
+/****************************************navbar ends****************************************************/
+/* Header & Breadcrumbs */
+        .breadcrumb-nav { font-size: 0.9rem; color: #666; margin-bottom: 20px; }
+        .page-title { border-bottom: 2px solid #000; padding-bottom: 5px; margin-bottom: 30px; font-weight: bold; }
+        
+        /* Custom Buttons */
+        .btn-outline-dark-custom { border: 1px solid #000; border-radius: 8px; font-weight: 500; }
+        
+        /* Product Card Styling */
+        .product-card {
+            border: 1px solid #ddd;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            padding: 0;
+            border-radius: 0;
+        }
+        .product-img-container {
+            padding: 20px;
+            text-align: center;
+            height: 250px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .product-img-container img { max-height: 100%; max-width: 100%; }
+        .product-info { padding: 15px; flex-grow: 1; }
+        .product-title { font-weight: bold; font-size: 1rem; min-height: 48px; margin-bottom: 5px; }
+        .product-sub { color: #666; font-size: 0.85rem; margin-bottom: 8px; }
+        .stars { color: #ffcc00; font-size: 0.9rem; }
+        .review-count { color: #666; font-size: 0.85rem; }
+        .price { font-size: 1.25rem; font-weight: bold; margin: 10px 0; }
+        .weight-tag {
+            background: #000;
+            color: #fff;
+            display: inline-block;
+            padding: 2px 10px;
+            border-radius: 4px;
+            font-size: 0.85rem;
+            margin-bottom: 15px;
+        }
+        .btn-add-cart {
+            background-color: #0047ff;
+            color: white;
+            border: none;
+            width: 100%;
+            padding: 10px;
+            font-weight: bold;
+            border-radius: 0 0 4px 4px;
+        }
+
+        /* Banner Styling */
+        .banner-container { position: relative; }
+        .banner-text-box { padding-top: 15px; }
+        .banner-title { font-weight: bold; font-size: 1.4rem; margin-bottom: 2px; }
+        
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .product-card { margin-bottom: 20px; }
+        }
+ .custom-pagination .page-link{
+    border-radius:50px;
+    margin:5px;
+    color:black;
+    border:1px solid #ccc;
+    min-width:40px;
+    text-align:center;
+}
+
+.custom-pagination .page-item.active .page-link{
+    background-color:green;
+    border-color:green;
+    color:white;
+}
+
+.custom-pagination .page-link:hover{
+    background-color:lightgreen;
+}
+
+        /********************************************************* FOOTER *********************************************/
+
+
+.footer {
+    background-color: #1e4bc7; /* Brand Blue */
+    color: white;
+    padding: 40px 60px;
+}
+
+.footer-top {
+    margin-bottom: 40px;
+}
+
+.logo-section h2 {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 30px;
+    align-items: start;
+}
+
+.footer-col h3 {
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+    font-weight: 800;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 8px;
+}
+
+.footer-col ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+.footer-col ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Social Media Icons */
+.social-icons {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 40px;
+    font-size: 1.5rem;
+}
+
+.social-icons a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Get in Touch Section */
+.get-in-touch h3 {
+    margin-top: 0;
+}
+
+.get-in-touch p {
+    margin: 5px 0;
+    font-size: 1rem;
+}
+
+/* Subscribe Form */
+.subscribe-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.subscribe-form input {
+    padding: 12px 15px;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    width: 100%;
+    max-width: 250px;
+}
+
+.subscribe-form button {
+    padding: 12px 15px;
+    border: none;
+    border-radius: 4px;
+    background-color: white;
+    color: black;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    width: 100%;
+    max-width: 250px;
+    transition: background-color 0.3s;
+}
+
+.subscribe-form button:hover {
+    background-color: #f0f0f0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .footer {
+        padding: 40px 20px;
+    }
+}
+/*///
+  body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f8f9fa;
+        }
+
+        /* Hero Banner Styling */
+        .hero-section {
+            position: relative;
+            height: 450px;
+            background: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.1)), 
+                        url("../images/pic\ \(74\).png"); 
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Central Blue Logo Circle */
+        .logo-circle {
+            width: 220px;
+            height: 220px;
+            background-color: #0047ff;
+            border-radius: 50%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .logo-circle h1 {
+            font-weight: 800;
+            font-size: 1.5rem;
+            margin: 0;
+        }
+
+        /* Floating Services Container */
+        .services-container {
+            margin-top: -80px; /* Overlaps the hero image */
+            background: white;
+            border-radius: 20px;
+            padding: 40px 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            position: relative;
+            z-index: 10;
+        }
+
+        /* Individual Service Cards */
+        .service-card {
+            background-color: #9dff9d; /* Light green from screenshot */
+            border-radius: 0; 
+            padding: 30px 10px;
+            text-align: center;
+            transition: transform 0.2s;
+            height: 100%;
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            border: none;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            filter: brightness(0.95);
+        }
+
+        .service-card i {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: #000;
+        }
+
+        .service-card span {
+            font-weight: 700;
+            color: #000;
+            font-size: 0.9rem;
+            line-height: 1.2;
+        }
+
+        /* Breadcrumb style */
+        .breadcrumb-nav {
+            padding: 10px 20px;
+            font-size: 0.85rem;
+            color: #666;
+        }
+        /*////
+         body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #fff;
+        }
+
+        /* Color Palette */
+        .bg-lime { background-color: #9dff9d; }
+        .bg-brand-blue { background-color: #0047ff; }
+        
+        /* Header Section */
+        .intro-section {
+            padding: 40px 60px;
+        }
+
+        /* Promo Cards Styling */
+        .promo-row {
+            padding: 0 40px;
+        }
+
+        .promo-card {
+            height: 400px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px 40px;
+        }
+
+        .summer-special-text {
+            color: white;
+        }
+
+        .image-container {
+            height: 400px;
+            overflow: hidden;
+            padding: 0;
+        }
+
+        .image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Button Styling */
+        .btn-custom-white {
+            background-color: white;
+            color: black;
+            border-radius: 50px;
+            padding: 12px 45px;
+            font-weight: 800;
+            border: none;
+            margin-top: 20px;
+        }
+
+        .btn-custom-blue {
+            background-color: #0047ff;
+            color: white;
+            border-radius: 50px;
+            padding: 12px 45px;
+            font-weight: 800;
+            border: none;
+            margin-top: 20px;
+        }
+
+        h2 { font-weight: 800; }
+        .promo-card h3 { font-weight: 800; }
+
+        /* Custom Colors */
+        .bg-lime-brand { background-color: #9dff9d !important; }
+        .bg-blue-brand { background-color: #0047ff !important; }
+        .text-blue-brand { color: #0047ff !important; }
+
+        /* Header Section */
+        .pet-services-header {
+            padding: 4rem 3rem;
+        }
+
+        /* Promo Banner Section */
+        .promo-banner {
+            margin-top: 2rem;
+            margin-bottom: 4rem;
+        }
+
+        .promo-box {
+            min-height: 450px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .promo-image-container img {
+            width: 100%;
+            height: 450px;
+            object-fit: cover;
+        }
+
+        /* Buttons */
+        .btn-pill {
+            border-radius: 50px;
+            padding: 0.8rem 3rem;
+            font-weight: 800;
+            font-size: 1.1rem;
+            border: none;
+        }
+
+        .btn-white { background-color: #ffffff; color: #000; }
+        .btn-blue { background-color: #0047ff; color: #ffffff; }
+        
+        .btn-square {
+            background-color: #0047ff;
+            color: white;
+            padding: 0.75rem 2.5rem;
+            font-weight: 700;
+            border: none;
+            border-radius: 0;
+        }
+
+        /* Info Cards Section */
+        .info-card {
+            border: 1px solid #333;
+            min-height: 400px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .info-card p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            line-height: 1.4;
+        }
+
+        h2, h3 { font-weight: 800; }
+
+       /********************************************************* FOOTER *********************************************/
+
+
+.footer {
+    background-color: #1e4bc7; /* Brand Blue */
+    color: white;
+    padding: 40px 60px;
+}
+
+.footer-top {
+    margin-bottom: 40px;
+}
+
+.logo-section h2 {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 30px;
+    align-items: start;
+}
+
+.footer-col h3 {
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+    font-weight: 800;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 8px;
+}
+
+.footer-col ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+.footer-col ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Social Media Icons */
+.social-icons {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 40px;
+    font-size: 1.5rem;
+}
+
+.social-icons a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Get in Touch Section */
+.get-in-touch h3 {
+    margin-top: 0;
+}
+
+.get-in-touch p {
+    margin: 5px 0;
+    font-size: 1rem;
+}
+
+/* Subscribe Form */
+.subscribe-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.subscribe-form input {
+    padding: 12px 15px;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    width: 100%;
+    max-width: 250px;
+}
+
+.subscribe-form button {
+    padding: 12px 15px;
+    border: none;
+    border-radius: 4px;
+    background-color: white;
+    color: black;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    width: 100%;
+    max-width: 250px;
+    transition: background-color 0.3s;
+}
+
+.subscribe-form button:hover {
+    background-color: #f0f0f0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .footer {
+        padding: 40px 20px;
+    }
+}

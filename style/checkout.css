@@ -1,0 +1,295 @@
+
+body {
+    font-family: Arial, sans-serif;
+}
+/* nav bar */
+.top-navbar {
+    background-color: #2f52d3;
+}
+
+.navbar-brand {
+    color: #fff !important;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.nav-link {
+    color: #fff !important;
+    font-weight: 500;
+}
+
+
+
+.search-input {
+    width: 400px;
+    border-radius: 30px;
+    padding-left: 40px;
+}
+
+.search-wrapper {
+    position: relative;
+}
+
+.search-wrapper i {
+    position: absolute;
+    top: 50%;
+    left: 15px;
+    transform: translateY(-50%);
+    color: gray;
+}
+
+.cart-badge {
+    position: absolute;
+    top: -5px;
+    right: -8px;
+    font-size: 12px;
+}
+.navbar ul li a.active {
+    color: #ffcc00 !important; 
+    font-weight: bold;
+    text-decoration: underline; 
+}
+
+
+
+@media (max-width: 992px) {
+    .search-input {
+        width: 100%;
+        margin: 10px 0;
+    }
+}
+/* drop down */
+/* Mega Menu */
+/* MEGA MENU FIX */
+.navbar .dropdown-menu {
+  margin-top: 0;
+}
+
+.navbar .nav-item.dropdown {
+  position: static;
+}
+
+.navbar .dropdown-menu {
+  width: 100%;
+  left: 0;
+  right: 0;
+  display: none;
+}
+
+.navbar .nav-item.dropdown:hover > .dropdown-menu {
+  display: block;
+  visibility: visible;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Remove Bootstrap click transform issue */
+.dropdown-menu.fade {
+  transform: none !important;
+}
+/****************************************navbar ends****************************************************/
+
+
+ body { background-color: #fff; font-family: sans-serif; }
+        .breadcrumb-nav { font-size: 0.85rem; color: #6c757d; margin-bottom: 20px; }
+        .checkout-container { max-width: 1100px; margin-top: 20px; }
+        .form-label-custom { font-weight: 600; margin-bottom: 15px; font-size: 1.2rem; }
+        .form-control { padding: 12px; border: 1px solid #ced4da; border-radius: 4px; }
+        
+        /* Summary Sidebar Styling */
+        .order-summary {
+            background-color: #98ff98; /* Light green from image */
+            padding: 30px;
+            border-radius: 4px;
+            height: 100%;
+        }
+        .product-img { width: 80px; height: 80px; object-fit: cover; border-radius: 5px; background: #fff; }
+        .apply-btn { background-color: #0046ff; color: white; border: none; padding: 0 25px; }
+        .total-row { border-top: 1px solid #000; padding-top: 10px; margin-top: 10px; }
+        .tax-info { font-size: 0.7rem; color: #555; }
+
+        .payment-method-container {
+            max-width: 600px;
+            margin: 20px auto;
+        }
+        .payment-option {
+            border: 1px solid #333;
+            border-radius: 12px;
+            padding: 15px 20px;
+            margin-bottom: 15px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            transition: background-color 0.2s;
+        }
+        .payment-option:hover {
+            background-color: #f8f9fa;
+        }
+        /* Custom Radio Styling */
+        .custom-radio {
+            width: 24px;
+            height: 24px;
+            border: 2px solid #333;
+            border-radius: 50%;
+            margin-right: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        input[type="radio"]:checked + .payment-option .custom-radio::after {
+            content: "";
+            width: 12px;
+            height: 12px;
+            background-color: #333;
+            border-radius: 50%;
+        }
+        .payment-text {
+            flex-grow: 1;
+            font-weight: 500;
+            color: #6c757d;
+        }
+        .payment-logos img {
+            height: 18px;
+            margin-left: 8px;
+            filter: grayscale(20%);
+        }
+        .btn-order {
+            background-color: #0046ff;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            padding: 15px;
+            font-weight: bold;
+            font-size: 1.2rem;
+            width: 100%;
+            margin-top: 10px;
+        }
+        /* Hide default radio but keep accessible */
+        .pixel-radio {
+            position: absolute;
+            opacity: 0;
+            cursor: pointer;
+        }
+    
+
+
+
+
+
+        /********************************************************* FOOTER *********************************************/
+
+
+.footer {
+    background-color: #1e4bc7; /* Brand Blue */
+    color: white;
+    padding: 40px 60px;
+}
+
+.footer-top {
+    margin-bottom: 40px;
+}
+
+.logo-section h2 {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 30px;
+    align-items: start;
+}
+
+.footer-col h3 {
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+    font-weight: 800;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 8px;
+}
+
+.footer-col ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+.footer-col ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Social Media Icons */
+.social-icons {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 40px;
+    font-size: 1.5rem;
+}
+
+.social-icons a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Get in Touch Section */
+.get-in-touch h3 {
+    margin-top: 0;
+}
+
+.get-in-touch p {
+    margin: 5px 0;
+    font-size: 1rem;
+}
+
+/* Subscribe Form */
+.subscribe-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.subscribe-form input {
+    padding: 12px 15px;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    width: 100%;
+    max-width: 250px;
+}
+
+.subscribe-form button {
+    padding: 12px 15px;
+    border: none;
+    border-radius: 4px;
+    background-color: white;
+    color: black;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    width: 100%;
+    max-width: 250px;
+    transition: background-color 0.3s;
+}
+
+.subscribe-form button:hover {
+    background-color: #f0f0f0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .footer {
+        padding: 40px 20px;
+    }
+}

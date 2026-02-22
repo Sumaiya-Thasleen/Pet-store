@@ -1,0 +1,281 @@
+body {
+    font-family: Arial, sans-serif;
+}
+/* nav bar */
+.top-navbar {
+    background-color: #2f52d3;
+}
+
+.navbar-brand {
+    color: #fff !important;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.nav-link {
+    color: #fff !important;
+    font-weight: 500;
+}
+
+
+
+.search-input {
+    width: 400px;
+    border-radius: 30px;
+    padding-left: 40px;
+}
+
+.search-wrapper {
+    position: relative;
+}
+
+.search-wrapper i {
+    position: absolute;
+    top: 50%;
+    left: 15px;
+    transform: translateY(-50%);
+    color: gray;
+}
+
+.cart-badge {
+    position: absolute;
+    top: -5px;
+    right: -8px;
+    font-size: 12px;
+}
+.navbar ul li a.active {
+    color: #ffcc00 !important; 
+    font-weight: bold;
+    text-decoration: underline; 
+}
+
+
+
+@media (max-width: 992px) {
+    .search-input {
+        width: 100%;
+        margin: 10px 0;
+    }
+}
+/* drop down */
+/* Mega Menu */
+/* MEGA MENU FIX */
+.navbar .dropdown-menu {
+  margin-top: 0;
+}
+
+.navbar .nav-item.dropdown {
+  position: static;
+}
+
+.navbar .dropdown-menu {
+  width: 100%;
+  left: 0;
+  right: 0;
+  display: none;
+}
+
+.navbar .nav-item.dropdown:hover > .dropdown-menu {
+  display: block;
+  visibility: visible;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Remove Bootstrap click transform issue */
+.dropdown-menu.fade {
+  transform: none !important;
+}
+/****************************************navbar ends****************************************************/
+.mission-overlay{
+    height: 80px;
+    width: 100%;
+
+    background-image:
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url("your-image.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+ padding: 30px !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white
+}
+.mission-section{
+    padding: 30px !important;
+}
+/* Anything For Pets*/
+/* Color Palette */
+
+.bg-light-green { background-color: #9dff96; } 
+
+
+.blue-label {
+    position: absolute;
+    bottom: -15px;
+    left: 5%;
+    width: 90%;
+    background-color: #0d6efd;
+    color: white;
+    padding: 30px !important;
+    font-weight: bold;
+    border-radius: 10px;
+}
+/**/
+/* Custom Brand Colors */
+.custom-blue-btn {
+    background-color: #1a49c4 !important;
+    border: none;
+    border-radius: 8px;
+}
+
+.bg-light-green {
+    background-color: #9dff96 !important; /* The bright green from the image */
+}
+
+/* Card Image Styling */
+.card-img-top {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+/* Rounded container for the bottom row */
+.rounded-overflow {
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+/* Text adjustments for the green section */
+.text-content p {
+    font-size: 0.95rem;
+    color: #000;
+}
+
+.text-content h5 {
+    font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+    .bg-light-green {
+        padding: 30px !important;
+    }
+}
+/********************************************************* FOOTER *********************************************/
+
+
+.footer {
+    background-color: #1e4bc7; /* Brand Blue */
+    color: white;
+    padding: 40px 60px;
+}
+
+.footer-top {
+    margin-bottom: 40px;
+}
+
+.logo-section h2 {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 30px;
+    align-items: start;
+}
+
+.footer-col h3 {
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+    font-weight: 800;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 8px;
+}
+
+.footer-col ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+.footer-col ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Social Media Icons */
+.social-icons {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 40px;
+    font-size: 1.5rem;
+}
+
+.social-icons a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Get in Touch Section */
+.get-in-touch h3 {
+    margin-top: 0;
+}
+
+.get-in-touch p {
+    margin: 5px 0;
+    font-size: 1rem;
+}
+
+/* Subscribe Form */
+.subscribe-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.subscribe-form input {
+    padding: 12px 15px;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    width: 100%;
+    max-width: 250px;
+}
+
+.subscribe-form button {
+    padding: 12px 15px;
+    border: none;
+    border-radius: 4px;
+    background-color: white;
+    color: black;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    width: 100%;
+    max-width: 250px;
+    transition: background-color 0.3s;
+}
+
+.subscribe-form button:hover {
+    background-color: #f0f0f0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .footer {
+        padding: 40px 20px;
+    }
+}

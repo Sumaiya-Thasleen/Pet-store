@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="PetPalace - Shop premium pet food, toys, grooming and accessories for dogs, cats and more. Best offers and top rated products.">
+  <meta name="keywords" content="pet shop, dog food, cat toys, pet grooming, pet accessories">
+  <meta name="author" content="PetPalace">
+  <title>Pet Palace </title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="../style/about.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+
+  <header>
+    <nav class="navbar navbar-expand-lg top-navbar py-3">
+      <div class="container">
+
+        <!-- Logo -->
+        <a class="navbar-brand d-flex align-items-center" href="#">
+          <i class="bi bi-paw-fill me-2"></i> PetPalooza
+        </a>
+
+        <!-- Toggle Button -->
+        <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navbar Content -->
+        <div class="collapse navbar-collapse" id="mainNavbar">
+
+          <!-- Search Bar -->
+          <form class="mx-lg-auto search-wrapper">
+            <i class="bi bi-search"></i>
+            <input class="form-control search-input" type="search" placeholder="Search for products"
+              aria-label="Search">
+          </form>
+
+          <!-- Right Side Menu -->
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+
+            <li class="nav-item">
+              <a class="nav-link  " href="../index.html">Home</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link active " href="about.html">About</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="login.html"><i class="bi bi-person"></i> Log In</a>
+            </li>
+
+               <li class="nav-item position-relative">
+                            <a class="nav-link" href="cart.html">
+                               🛒 Cart : <span id="cart-count">0</span>
+                            </a>
+                        </li>
+
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Second Menu Row -->
+    <nav class="navbar navbar-expand-lg top-navbar pt-0">
+      <div class="container">
+        <div class="collapse navbar-collapse show">
+
+          <ul class="navbar-nav mx-auto">
+
+            <li class="nav-item dropdown position-static">
+              <a class="nav-link dropdown-toggle " href="dog.html">Dog</a>
+
+              <div class="dropdown-menu w-100 mt-0 border-0 shadow">
+                <div class="container">
+                  <div class="row py-4">
+
+                    <!-- Column 1 -->
+                    <div class="col-md-2">
+                      <h6 class="fw-bold">Dry & Wet Food</h6>
+                      <a class="dropdown-item" href="#">Dry Dog Food</a>
+                      <a class="dropdown-item" href="#">Wet Dog Food</a>
+                      <a class="dropdown-item" href="#">Veg Dog Food</a>
+                      <a class="dropdown-item" href="#">Grain Free Dog Food</a>
+                      <a class="dropdown-item" href="#">Human Grade Food</a>
+                      <a class="dropdown-item" href="#">Low Grain Dog Food</a>
+                      <a class="dropdown-item" href="#">Prescription Dog Food</a>
+                      <a class="dropdown-item" href="#">Puppy Food</a>
+                    </div>
+
+                    <!-- Column 2 -->
+                    <div class="col-md-2">
+                      <h6 class="fw-bold">Clothing</h6>
+                      <a class="dropdown-item" href="#">T-shirts</a>
+                      <a class="dropdown-item" href="#">Raincoat</a>
+                      <a class="dropdown-item" href="#">Sweaters</a>
+                      <a class="dropdown-item" href="#">Special Occasion Wear</a>
+                      <a class="dropdown-item" href="#">Hoodies & Sweatshirts</a>
+                      <a class="dropdown-item" href="#">Jackets</a>
+                      <a class="dropdown-item" href="#">Socks</a>
+                      <a class="dropdown-item" href="#">Dresses</a>
+                      <a class="dropdown-item" href="#">Shoes</a>
+                      <a class="dropdown-item" href="#">Bandana</a>
+                    </div>
+
+                    <!-- Column 3 -->
+                    <div class="col-md-2">
+                      <h6 class="fw-bold">Dog Toys</h6>
+                      <a class="dropdown-item" href="#">Rope Toys</a>
+                      <a class="dropdown-item" href="#">Tough Chew Toys</a>
+                      <a class="dropdown-item" href="#">Chew Toys</a>
+                      <a class="dropdown-item" href="#">Plush Toys</a>
+                      <a class="dropdown-item" href="#">Interactive Toys</a>
+                      <a class="dropdown-item" href="#">Squeaky Toys</a>
+                      <a class="dropdown-item" href="#">Ball Toys</a>
+                      <a class="dropdown-item" href="#">Fetch Toys</a>
+                    </div>
+
+                    <!-- Column 4 -->
+                    <div class="col-md-3">
+                      <h6 class="fw-bold">Health Care</h6>
+                      <a class="dropdown-item" href="#">Skin Care</a>
+                      <a class="dropdown-item" href="#">Eye Care</a>
+                      <a class="dropdown-item" href="#">Digestion & Immunity</a>
+                      <a class="dropdown-item" href="#">Hip And Joint Care</a>
+                      <a class="dropdown-item" href="#">Dental Care</a>
+                      <a class="dropdown-item" href="#">Calcium Supplements</a>
+                      <a class="dropdown-item" href="#">Ear Care</a>
+                      <a class="dropdown-item" href="#">Deworming</a>
+                      <a class="dropdown-item" href="#">Tick And Flea Solutions</a>
+                      <a class="dropdown-item" href="#">Antibiotics</a>
+                    </div>
+
+                    <!-- Column 5 -->
+                    <div class="col-md-3">
+                      <h6 class="fw-bold">Dog Beds & Mats</h6>
+                      <a class="dropdown-item" href="#">Dog Beds</a>
+                      <a class="dropdown-item" href="#">Dog Cushions</a>
+                      <a class="dropdown-item" href="#">Dog Blankets</a>
+                      <a class="dropdown-item" href="#">Dog Mats</a>
+                      <a class="dropdown-item" href="#">Wooden Furniture</a>
+                      <a class="dropdown-item" href="#">Dog Tents</a>
+                    </div>
+
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle " href="cat.html">Cat</a>
+              <div class="dropdown-menu w-100 mt-0 border-0 shadow">
+                <div class="container">
+                  <div class="row py-4">
+
+                    <!-- Column 1 -->
+                    <div class="col-md-2">
+                      <h6 class="fw-bold">Dry & Wet Food</h6>
+                      <a class="dropdown-item" href="#">Kitten Food</a>
+                      <a class="dropdown-item" href="#">Canned Cat Food</a>
+                      <a class="dropdown-item" href="#">Dry Cat Food</a>
+                      <a class="dropdown-item" href="#">Gravy Cat Food</a>
+                      <a class="dropdown-item" href="#">Presian Cat Food</a>
+                      <a class="dropdown-item" href="#"> Grain Free Cat Food</a>
+
+                    </div>
+
+                    <!-- Column 2 -->
+                    <div class="col-md-2">
+                      <h6 class="fw-bold">Creamy & natural treats</h6>
+                      <a class="dropdown-item" href="#">Creamy Cat Treats</a>
+                      <a class="dropdown-item" href="#">Natural Cat Treats</a>
+
+                    </div>
+
+                    <!-- Column 3 -->
+                    <div class="col-md-2">
+                      <h6 class="fw-bold">Cat Toys</h6>
+                      <a class="dropdown-item" href="#">Cat Interactive</a>
+                      <a class="dropdown-item" href="#"> Toys</a>
+                      <a class="dropdown-item" href="#">Catnip</a>
+                      <a class="dropdown-item" href="#">Plush Toys</a>
+
+                    </div>
+                    <!-- Column 4 -->
+                    <div class="col-md-3">
+                      <h6 class="fw-bold">Grooming</h6>
+                      <a class="dropdown-item" href="#">Brushes & Combs</a>
+                      <a class="dropdown-item" href="#">Cat Shampoo & Conditioners</a>
+                      <a class="dropdown-item" href="#">Paws & Nail Care</a>
+                      <a class="dropdown-item" href="#">Trimmer & Tools</a>
+                      <a class="dropdown-item" href="#">Waterless Care</a>
+                      <a class="dropdown-item" href="#">Btahing Supplements</a>
+
+                    </div>
+
+                    <!-- Column 5 -->
+                    <div class="col-md-3">
+                      <h6 class="fw-bold">Cleaning & odour control</h6>
+                      <a class="dropdown-item" href="#">Wipes & Stain Removes</a>
+                      <a class="dropdown-item" href="#">Diapers & Lint Rollers</a>
+                      <a class="dropdown-item" href="#">Cat Deodorizes</a>
+                      <a class="dropdown-item" href="#">Dog Mats</a>
+                      <a class="dropdown-item" href="#">Wooden Furniture</a>
+                      <a class="dropdown-item" href="#">Dog Tents</a>
+                    </div>
+
+                  </div>
+                </div>
+              </div>
+
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="smallpets.html" >Small pets</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Hamsters</a></li>
+                <li><a class="dropdown-item" href="#">Guinea Pigs</a></li>
+                <li><a class="dropdown-item" href="#">Rabbits</a></li>
+                <li><a class="dropdown-item" href="#">Rats</a></li>
+                <li><a class="dropdown-item" href="#">Fishs</a></li>
+
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="petservices.html" >Pet Services</a>
+              <div class="dropdown-menu w-100 mt-0 border-0 shadow">
+                <div class="container">
+                  <div class="row py-4">
+
+                    <!-- Column 1 -->
+                    <div class="col-md-2">
+                      <h6 class="fw-bold">Service</h6>
+                      <a class="dropdown-item" href="#">Groomiong Salon</a>
+                      <a class="dropdown-item" href="#">Training Classess</a>
+                      <a class="dropdown-item" href="#">Pet Hostel Boarding</a>
+                      <a class="dropdown-item" href="#">Doggie Day Camp</a>
+                      <a class="dropdown-item" href="#">Vatenary Care</a>
+
+
+
+                    </div>
+
+                    <!-- Column 1 -->
+                    <div class="col-md-2">
+                      <h6 class="fw-bold">Adoption</h6>
+                      <a class="dropdown-item" href="#">Pet Adoption</a>
+                      <a class="dropdown-item" href="#">Petpalooza Charities</a>
+
+
+
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Shop by Brand</a>
+              <ul class="dropdown-menu">
+                <img src="../images/pic (1).png " class="img-fluid" alt="...">
+                <img src="../images/pic (2).png" class="img-fluid" alt="...">
+                <img src="../images/pic (3).png" class="img-fluid" alt="...">
+                <img src="../images/pic (60).png" class="img-fluid" alt="...">
+                <img src="../images/pic (61).png" class="img-fluid" alt="...">
+                <img src="../images/pic (96).png" class="img-fluid" alt="...">
+
+                <img src="../images/pic (97).png" class="img-fluid" alt="...">
+                <img src="../images/pic (105).png" class="img-fluid" alt="...">
+                <img src="../images/pic (108).png" class="img-fluid" alt="...">
+                <img src="../images/pic (109).png" class="img-fluid" alt="...">
+                <img src="../images/pic (9).png" class="img-fluid" alt="...">
+
+                <img src="../images/pic (10).png" class="img-fluid" alt="...">
+
+
+              </ul>
+            </li>
+
+
+            <li class="nav-item">
+              <a class="nav-link" href="#">Shop by Breed</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="consult.html">Consult a Vet</a>
+            </li>
+
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+    <!-------------------------------------------------------------------------------------------->
+    <div class="mission-section position-relative text-center text-white d-flex align-items-end justify-content-center "
+        style="background-image: url('../images/pic\ \(91\).png'); background-size: cover; background-position: center; height: 400px; width: 100%;">
+
+        <div class="mission-overlay mb-5 p-4 rounded-5">
+            <h2 class="fw-bold mb-3">Our Mission : </h2>
+            <p class="px-md-5 ">
+                Every day with every connection, Petpalooza passionate associates help bring pet parents closer to their
+                pets so they can live more fulfilled life
+            </p>
+        </div>
+    </div>
+    <!---------------------------------------->
+
+
+    <section class="bg-light-green py-5 px-3">
+        <div class="container text-center py-4">
+            <h2 class="fw-bold mb-4">ANYTHING for PETS®</h2>
+            <p class="mx-auto" style="max-width: 900px; line-height: 1.8;">
+                We love pets, and we believe loving pets makes us better people. That's one of the many reasons we do
+                Anything for Pets – because they will do anything for us. Anything for Pets is our commitment to pet
+                parents, it's how we do business and who we are as pet lovers.As the leader in pet care, we make our decisions based on how we can bring pet parents closer to their pets.From dressing in matching costumes, to finding perfect treats and toys, we innovate solutions and unique, must-have products to create more ways for pets to be a part of our everyday lives.Our trusted and skilled associates share the same passion for pets as the pet parents we serve,helping pet parents choose from our offering of the largest variety of pets products and services in one convenient place - in your neighborhood or the palm of your hand.With more than 1,660 locations in North America, we pride ourselves on our unrivaled variety of pet food, treats,toys, and apparel, as well as our servicesincluding training, grooming,boarding and more.
+            </p>
+        </div>
+    </section>
+    <!---------------------------------->
+    <div class="container py-5">
+    
+    <div class="row g-4 justify-content-center mb-5">
+        <div class="col-12 col-md-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4 text-center p-3">
+                <img src="../images/pic (93).png" class="card-img-top rounded-4 mb-3" alt="Our Story">
+                <div class="card-body p-0">
+                    <button class="btn btn-primary custom-blue-btn px-5 py-2 fw-bold">Our story</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4 text-center p-3">
+                <img src="../images/pic (94).png" class="card-img-top rounded-4 mb-3" alt="Media Resources">
+                <div class="card-body p-0">
+                    <button class="btn btn-primary custom-blue-btn px-5 py-2 fw-bold">Media resources</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4 text-center p-3">
+                <img src="../images/pic (95).png" class="card-img-top rounded-4 mb-3" alt="Charities">
+                <div class="card-body p-0">
+                    <button class="btn btn-primary custom-blue-btn px-5 py-2 fw-bold">Charities</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row g-0 rounded-overflow shadow-sm">
+        <div class="col-12 col-md-6 bg-light-green d-flex align-items-center p-5">
+            <div class="text-content">
+                <h5 class="fw-bold mb-3">10 Reasons to Love #LifeAtPetSmart</h5>
+                <p class="mb-0 lh-base">
+                    Since 2020, we’ve committed over $250 million to increased wages and benefits to help ensure the health, safety, and well-being of associates. Our associates come to PetSmart because they love pets, and we want them to stay because they feel a deep sense of belonging and support in building a future for themselves here. Here are just ten reasons why #LifeAtPetSmart is so doggone great!
+                </p>
+            </div>
+        </div>
+        <div class="col-12 col-md-6">
+            <img src="../images/pic (92).png" class="img-fluid h-100 object-fit-cover" alt="Happy Couple with Dog">
+        </div>
+    </div>
+</div>
+
+
+ <!---FOOTER -->
+    <footer class="footer">
+      <div class="footer-top">
+        <div class="logo-section">
+          <span class="paws">🐾🐾</span>
+          <h2>PetPalooza</h2>
+        </div>
+      </div>
+
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>PetPalooza</h3>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Shop</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Categories</h3>
+          <ul>
+            <li><a href="#">Dog</a></li>
+            <li><a href="#">Cat</a></li>
+            <li><a href="#">Fish</a></li>
+            <li><a href="#">Rats</a></li>
+            <li><a href="#">Rabbits</a></li>
+            <li><a href="#">Hamsters</a></li>
+            <li><a href="#">Guinea pigs</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Support</h3>
+          <ul>
+            <li><a href="#">Privacy policy</a></li>
+            <li><a href="#">Refund & returns policy</a></li>
+            <li><a href="#">Shipping policy</a></li>
+            <li><a href="#">Terms & conditions</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Follow</h3>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+          </div>
+
+          <div class="get-in-touch">
+            <h3>Get in Touch</h3>
+            <p>Call: +91-1234567890</p>
+            <p>Email: support@petpalooza.com</p>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3>For Subscribe,</h3>
+          <form class="subscribe-form">
+            <input type="email" placeholder="Email" required>
+            <button type="submit">Subscribe Now</button>
+          </form>
+        </div>
+      </div>
+    </footer>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!--  External JS -->
+    <script src="../javascript/script.js"></script>
+</body>
+
+</html>
+
+   
